@@ -1,5 +1,7 @@
 # Generar llaves de seguridad
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961221.svg)](https://doi.org/10.5281/zenodo.24961221)
+
 Con esta llave no necesitaras usar nuevamente tu contraseña en los servidores que la contengan y mientras estes usando esa computadora.
 
 Primero debes contar con una consola en lenguaje bash
